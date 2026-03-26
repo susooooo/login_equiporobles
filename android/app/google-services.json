@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "2856515672",
+    "project_id": "login-equiporobles-690bc",
+    "storage_bucket": "login-equiporobles-690bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2856515672:android:e41ee74a5c2cb4a754f22d",
+        "android_client_info": {
+          "package_name": "com.example.login_equiporobles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmqLeh9YaGEAnrK87JsWlh34zok28-MTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
